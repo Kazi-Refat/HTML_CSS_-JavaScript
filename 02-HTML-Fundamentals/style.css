@@ -37,21 +37,17 @@ body {
   top: -15px;
   right: -30px;
 }
-article {
-  margin-bottom: 60px;
-}
 
 aside {
   background-color: #f7f7f7;
   border-top: 5px solid #1098ad;
   border-bottom: 5px solid #1098ad;
   padding: 50px 0;
-  width: 500px;
+  width: 300px;
   padding: 50px 40px;
 }
 nav a:link {
   margin-right: 30px;
-  margin-top: 10px;
   display: inline-block;
 }
 nav a:link:last-child {
@@ -100,16 +96,9 @@ li {
   font-family: sans-serif;
   margin-bottom: 10px;
 }
-.author-img {
-  float: left;
-  margin-bottom: 20px;
-}
 .author {
   font-style: italic;
   font-size: 18px;
-  float: left;
-  margin-top: 10px;
-  margin-left: 20px;
 }
 #copyright {
   font-size: 16px;
@@ -122,7 +111,9 @@ li {
   list-style: none;
   margin-left: 0px;
 }
-
+.related-link {
+  font-weight: bold;
+}
 a:link {
   color: #1098ad;
   text-decoration: none;
@@ -144,6 +135,16 @@ button {
   right: 50px;
 }
 /* FLOATS */
+/*
+.author-img {
+  float: left;
+  margin-bottom: 20px;
+}
+.author {
+  float: left;
+  margin-top: 10px;
+  margin-left: 20px;
+}
 h1 {
   float: left;
 }
@@ -163,4 +164,46 @@ aside {
 }
 footer {
   clear: both;
+}
+*/
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.author-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.author {
+  margin-left: 15px;
+}
+.related-post {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.related-author {
+  margin-bottom: 0px;
+  font-size: 14px;
+  font-weight: normal;
+  font-style: italic;
+}
+.related-link:link {
+  font-size: 17px;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+article {
+  flex: 0 0 825px;
+}
+aside {
+  flex: 0 0 300px;
+}
+.row {
+  margin-bottom: 50px;
+  gap: 50px;
+  display: flex;
+  align-items: flex-start;
 }

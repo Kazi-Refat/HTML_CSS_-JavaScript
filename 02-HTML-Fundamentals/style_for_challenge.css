@@ -45,8 +45,6 @@ a:active {
 .price {
   font-weight: bold;
   font-size: 24px;
-  float: left;
-  margin-bottom: 20px;
 }
 .shiping {
   text-transform: uppercase;
@@ -54,21 +52,23 @@ a:active {
   font-weight: bold;
   color: #777;
   background-color: white;
-  float: right;
-  margin-top: 5px;
-  margin-bottom: 20px;
 }
 .ready {
   clear: both;
   margin-bottom: 15px;
   line-height: 1.5;
 }
+.product-colors {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
 .color {
-  background-color: #000;
   height: 22px;
   width: 22px;
-  margin-right: 10px;
-  display: inline-block;
+}
+.color-black {
+  background-color: #000;
 }
 .color-blue {
   background-color: #2f6ee2;
@@ -84,9 +84,6 @@ a:active {
 }
 .color-brown {
   background-color: #885214;
-}
-.color:first-child {
-  margin-left: 10px;
 }
 .details-title {
   margin-bottom: 20px;
@@ -111,18 +108,22 @@ a:active {
   border: none;
   border-top: 5px solid black;
 }
-.child-box-1 {
-  float: left;
+.product-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
 }
-.child-box-2 {
-  width: 240px;
-  float: left;
-  margin-left: 40px;
-  margin-top: 20px;
+.product-img img {
+  display: block;
 }
-.child-box-3 {
-  width: 240px;
-  float: left;
-  margin-left: 40px;
-  margin-top: 20px;
+.container {
+  display: flex;
+  gap: 40px;
+}
+.product-info {
+  flex: 1;
+}
+.product-dtails {
+  flex: 1;
 }

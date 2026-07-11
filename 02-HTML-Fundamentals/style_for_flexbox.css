@@ -3,20 +3,35 @@
   font-family: sans-serif;
   background-color: #ddd;
   margin: 40px;
+
+  /* flexbox */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
 }
 .el {
 }
 .el--1 {
+  background-color: blueviolet;
+  align-self: flex-start;
 }
 .el--2 {
+  background-color: orangered;
 }
 .el--3 {
+  background-color: green;
+  height: 150px;
 }
 .el--4 {
+  background-color: orange;
 }
 .el--5 {
+  background-color: pink;
+  align-self: stretch;
 }
 .el--6 {
+  background-color: lightblue;
 }
 .el--7 {
   background-color: yellow;
