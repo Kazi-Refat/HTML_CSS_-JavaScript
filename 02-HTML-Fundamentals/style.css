@@ -15,7 +15,7 @@ body {
 .main-header {
   background-color: #f7f7f7;
   padding: 20px;
-  margin-bottom: 50px;
+  /* margin-bottom: 50px; */
   /* height: 80px; */
 }
 .post-header {
@@ -37,7 +37,6 @@ body {
   top: -15px;
   right: -30px;
 }
-
 aside {
   background-color: #f7f7f7;
   border-top: 5px solid #1098ad;
@@ -195,7 +194,7 @@ footer {
   margin-bottom: 5px;
   display: inline-block;
 }
-article {
+/* article {
   flex: 0 0 825px;
 }
 aside {
@@ -206,4 +205,20 @@ aside {
   gap: 50px;
   display: flex;
   align-items: flex-start;
+} */
+/* CSS GRID LAYOUT */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  column-gap: 75px;
+  row-gap: 60px;
+  align-items: start;
+}
+.main-header {
+  grid-column: 1/-1;
+  grid-row: 1/2;
+}
+footer {
+  grid-column: 1/-1;
+  grid-row: 3/4;
 }
